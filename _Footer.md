@@ -1,0 +1,1 @@
+Riptide is licensed under the MIT license.
